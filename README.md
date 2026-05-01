@@ -91,28 +91,19 @@ Tất cả 3 máy nằm trong cùng VMware VMnet8 (NAT)
 
 ---
 
-## 📁 Cấu trúc thư mục
+## 📂 Cấu trúc thư mục
 
-```
-nagios-monitoring/
+```text
+System-Network-Monitoring-Nagios/
+├── configs/                 # Thư mục chứa các file cấu hình tách rời
+│   ├── nagios.cfg           # Các dòng khai báo cfg_file= cần thêm vào file cấu hình gốc
+│   ├── webserver.cfg        # Cấu hình host & service cho Ubuntu Webserver
+│   └── windows.cfg          # Cấu hình host & service cho Windows (SNMP)
 │
-├── 📂 configs/                    # Toàn bộ file cấu hình Nagios
-│   ├── windows.cfg                # Cấu hình host & service cho Windows (SNMP)
-│   ├── webserver.cfg              # Cấu hình host & service cho Ubuntu Webserver
-│   └── nagios.cfg.patch           # Các dòng cfg_file= cần thêm vào nagios.cfg
+├── Doc/                     # Thư mục lưu trữ tài liệu
+│   └── nagios.docx          # Tài liệu báo cáo đồ án bản gốc (Word)
 │
-├── 📂 docs/                       # Tài liệu báo cáo đồ án
-│   └── BaoCao_Nagios_NT132.md     # Báo cáo đầy đủ định dạng Markdown
-│
-├── 📂 images/                     # Ảnh chụp màn hình minh họa
-│   ├── snmp-windows-config.png
-│   ├── nagios-dashboard.png
-│   ├── nagios-host-status.png
-│   ├── scenario-snmp-critical.png
-│   ├── scenario-disk-critical.png
-│   └── scenario-http-critical.png
-│
-└── README.md                      # File này
+└── README.md                # File tài liệu tổng quan dự án (hiện tại)
 ```
 
 ---
